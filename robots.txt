@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vote.tooooodayistheday.com/sitemap.xml
