@@ -1,0 +1,90 @@
+{
+  "updated_at": "2026-12-14",
+  "groups": [
+    {
+      "id": "daily-politics",
+      "title": "今天，政治離你多近？",
+      "intro": "先從買菜、喝茶與出門的一小步開始。",
+      "cards": [
+        {
+          "title": "成功國宅旁的電梯，為什麼蓋了又拆？",
+          "summary": "買菜、推娃娃車、卸貨與住家安寧，怎麼在兩座電梯前碰在一起？把市府說法、反對意見與工期文件分開讀。",
+          "url": "topics/chenggong-market/",
+          "image": "assets/editorial-lift.svg",
+          "label": "新整理",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "一杯手搖，茶從哪裡來？",
+          "summary": "按品牌、茶品查茶葉國家與台灣鄉鎮；明列名間產地，附逐項來源，保留未公開資訊。",
+          "url": "notes/taiwan-handshake-tea-origins-20261122.html",
+          "image": "assets/editorial-tea.svg",
+          "label": "既有資料",
+          "date": "2026-11-22"
+        },
+        {
+          "title": "李四川與蔣萬安提雙北公車399定期票，財源與路網待核",
+          "summary": "中央社11月19日報導，李四川與蔣萬安提出雙北公車月票方案，規劃30天不限次數搭乘，並表示將檢討路線與班次。這是公開政策主張，報導未確認正式實施日期。",
+          "url": "notes/taipei-new-taipei-bus-pass-399-policy-20261119.html",
+          "image": "assets/editorial-notes.svg",
+          "label": "選前背景",
+          "date": "2026-11-20"
+        },
+        {
+          "title": "新竹市長政見會已舉行，交通與社福方案待比對",
+          "summary": "中央社11月18日報導，新竹市長公辦電視政見會已舉行，莊競程、高虹安及何志勇就交通、教育、公共建設與社福提出方案，並討論輕軌進度。既有話題可由公告預告更新為活動已舉行。",
+          "url": "notes/hsinchu-city-official-election-tv-forums-20261116.html",
+          "image": "assets/editorial-notes.svg",
+          "label": "選前背景",
+          "date": "2026-11-21"
+        }
+      ]
+    },
+    {
+      "id": "follow-politics",
+      "title": "這件事，後來呢？",
+      "intro": "把原有的來龍去脈留下，新進度接著讀。",
+      "cards": [
+        {
+          "title": "名間的茶，到底發生什麼事？",
+          "summary": "茶產地、垃圾處理與環評，三條線分開讀。品牌表態與國外採訪將在查證後增補；此卡不代表今天已有新進度。",
+          "url": "topics/mingjian-tea/",
+          "image": "assets/editorial-tea.svg",
+          "label": "持續追蹤",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "選前之夜取消，當時發生什麼事？",
+          "summary": "回看已整理的事件時間線、路權爭議及來源。這是既有背景，不是今日新消息。",
+          "url": "topics/shen-citizens-night/",
+          "image": "assets/editorial-notes.svg",
+          "label": "背景回看",
+          "date": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": "ballot-politics",
+      "title": "這一票，後來怎麼算？",
+      "intro": "驗票結果專文尚待查核；先讀懂選票、資格與投票現場。",
+      "cards": [
+        {
+          "title": "登記成功就能參選？資格審定與正式公告的差別",
+          "summary": "全國名冊保留登記歷史。中選會已審定縣市長及議員資格，部分登記人不符；地方職別另須核對地方公告。",
+          "url": "notes/cec-eligibility.html",
+          "image": "assets/editorial-ballot.svg",
+          "label": "既有資料",
+          "date": "2026-10-16"
+        },
+        {
+          "title": "基隆投票所無障礙檢核：284處符合、4處列簡易設施改善",
+          "summary": "基隆選委會10/19公開的統計表列288處投票所：284處檢核符合規定、4處列設置簡易無障礙設施。這是公告統計，不是逐處現場複查完成或全程通行保證。",
+          "url": "notes/keelung-polling-accessibility-check-20261019.html",
+          "image": "assets/editorial-notes.svg",
+          "label": "既有資料",
+          "date": "2026-10-21"
+        }
+      ]
+    }
+  ]
+}

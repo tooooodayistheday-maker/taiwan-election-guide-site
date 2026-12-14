@@ -1,7 +1,41 @@
 {
-  "checkedAt": "2026-12-07",
+  "checkedAt": "2026-12-14",
   "editorialNote": "近期選舉議題編選，非聲量或支持度排名；對話由本站整理，不是真實民眾留言。",
   "topics": [
+    {
+      "id": "chenggong-market-elevators-20261214",
+      "title": "成功國宅旁的電梯，為什麼蓋了又拆？",
+      "shortTitle": "成功市場電梯爭議",
+      "category": "生活政治",
+      "symbol": "◇",
+      "county": "臺北市",
+      "districts": [
+        "大安區"
+      ],
+      "relatedNames": [],
+      "date": "2026-12-07",
+      "checkedAt": "2026-12-14",
+      "articleUrl": "https://vote.tooooodayistheday.com/topics/chenggong-market/",
+      "summary": "買菜、推娃娃車、卸貨與住家安寧，怎麼在兩座電梯前碰在一起？把市府說法、反對意見與工期文件分開讀。",
+      "steps": [
+        {
+          "speaker": "完整文章",
+          "text": "本篇新整理並列市府說法、反對意見與官方工期文件；不是12月14日突發事件。",
+          "sourceUrls": [
+            "https://vote.tooooodayistheday.com/topics/chenggong-market/"
+          ]
+        },
+        {
+          "speaker": "先分清楚文件與說法",
+          "text": "10月6日會議紀錄提及電梯變更與期程展延，12月7日聲明則說不能將整體調整歸因於單一電梯。完整變更項目與費用歸因仍待進一步核對。",
+          "sourceUrls": [
+            "https://www-ws.gov.taipei/Download.ashx?icon=.pdf&n=5biC5aC05pS55bu65bel56iL56ysMTEw5qyh6ZuZ6aaW6ZW35pyD6K2w57SA6YyELnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzQ2L3JlbGZpbGUvNDY2MjAvOTczMzk5Ny8wNGQ1NTM4OC0zODhjLTQ2OTUtYjg3Yi0zYTk3MmRlYjBkMWIucGRm",
+            "https://www.tcma.gov.taipei/News_Content.aspx?n=AC4FE820872E03E6&s=AD316943D4411F28&sms=72544237BBE4C5F6"
+          ]
+        }
+      ],
+      "question": "動線、決策程序與經費，哪些資料應一起公開？"
+    },
     {
       "id": "mingjian-tea-incinerator-20261122",
       "title": "名間的茶，到底發生什麼事？",
