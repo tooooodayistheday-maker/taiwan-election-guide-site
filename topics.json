@@ -1,7 +1,78 @@
 {
-  "checkedAt": "2026-12-14",
+  "checkedAt": "2026-12-15",
   "editorialNote": "近期選舉議題編選，非聲量或支持度排名；對話由本站整理，不是真實民眾留言。",
   "topics": [
+    {
+      "id": "hualien-recount-20261215",
+      "title": "花蓮驗票差238票，結果與爭議要怎麼分開看？",
+      "shortTitle": "花蓮縣長驗票結果",
+      "category": "生活政治",
+      "symbol": "◇",
+      "county": "花蓮縣",
+      "districts": [],
+      "relatedNames": [
+        "游淑貞",
+        "張峻"
+      ],
+      "date": "2026-12-14",
+      "checkedAt": "2026-12-15",
+      "articleUrl": "https://vote.tooooodayistheday.com/topics/hualien-recount/",
+      "summary": "12月14日法院公布數字，游淑貞仍領先；從一張選票看懂查封、重新計票與後續救濟。",
+      "steps": [
+        {
+          "speaker": "完整文章",
+          "text": "12月14日法院公布數字，游淑貞仍領先；從一張選票看懂查封、重新計票與後續救濟。",
+          "sourceUrls": [
+            "https://vote.tooooodayistheday.com/topics/hualien-recount/"
+          ]
+        }
+      ],
+      "question": "驗票結果、程序疑義與後續訴訟，哪些證據應分開看？"
+    },
+    {
+      "id": "mingjian-tea-incinerator-20261122",
+      "title": "名間的茶，到底發生什麼事？",
+      "shortTitle": "名間茶葉事件全解讀",
+      "category": "地方治理與產業",
+      "symbol": "◇",
+      "county": "南投縣",
+      "districts": [
+        "名間鄉"
+      ],
+      "relatedNames": [
+        "許淑華",
+        "温世政",
+        "陳翰立"
+      ],
+      "date": "2026-11-18",
+      "checkedAt": "2026-12-15",
+      "summary": "從名間茶的銷售流向與手搖茶品，到6處初期候選地、36筆替代提案、垃圾歷史代燒去向及各廠環境資料，再看環評、茶價與補助爭議。",
+      "steps": [
+        {
+          "speaker": "完整專題・先從這裡閱讀",
+          "text": "已整理成獨立長文：從茶產業、焚化爐選址，到環評時間線、茶菁價格與補助卡點；附逐段來源及尚未確認事項。下方連結可直接閱讀。",
+          "sourceUrls": [
+            "https://vote.tooooodayistheday.com/topics/mingjian-tea/"
+          ]
+        },
+        {
+          "speaker": "三條線要分開",
+          "text": "環境風險評估、產地市場信任與短期收購補助互相關聯，但不是同一種證據。不能由茶價下跌直接推定茶葉已遭污染，也不能用局部試驗概括所有長期風險。",
+          "sourceUrls": [
+            "https://www.ntepb.gov.tw/df_ufiles/sub8/南投縣垃圾處理及再生能源中心健康風險評估規劃及範疇說明會(定稿).pdf",
+            "https://news.pts.org.tw/article/830718"
+          ]
+        },
+        {
+          "speaker": "最近核對的補助進度",
+          "text": "11月18日報導仍有未撥款與執行方案分歧。本文列出原2+1與縣府3+1主張，並保留程序待核；沒有將承諾補助寫成已入帳。",
+          "sourceUrls": [
+            "https://www.sjtv.com.tw/articles/125076"
+          ]
+        }
+      ],
+      "question": "支持或反對之前，哪些環境、價格、執行進度資料應先公開？"
+    },
     {
       "id": "chenggong-market-elevators-20261214",
       "title": "成功國宅旁的電梯，為什麼蓋了又拆？",
@@ -35,50 +106,6 @@
         }
       ],
       "question": "動線、決策程序與經費，哪些資料應一起公開？"
-    },
-    {
-      "id": "mingjian-tea-incinerator-20261122",
-      "title": "名間的茶，到底發生什麼事？",
-      "shortTitle": "名間茶葉事件全解讀",
-      "category": "地方治理與產業",
-      "symbol": "◇",
-      "county": "南投縣",
-      "districts": [
-        "名間鄉"
-      ],
-      "relatedNames": [
-        "許淑華",
-        "温世政",
-        "陳翰立"
-      ],
-      "date": "2026-11-18",
-      "checkedAt": "2026-12-07",
-      "summary": "從名間茶的銷售流向與手搖茶品，到6處初期候選地、36筆替代提案、垃圾歷史代燒去向及各廠環境資料，再看環評、茶價與補助爭議。",
-      "steps": [
-        {
-          "speaker": "完整專題・先從這裡閱讀",
-          "text": "已整理成獨立長文：從茶產業、焚化爐選址，到環評時間線、茶菁價格與補助卡點；附逐段來源及尚未確認事項。下方連結可直接閱讀。",
-          "sourceUrls": [
-            "https://tooooodayistheday-maker.github.io/taiwan-election-guide-site/topics/mingjian-tea/"
-          ]
-        },
-        {
-          "speaker": "三條線要分開",
-          "text": "環境風險評估、產地市場信任與短期收購補助互相關聯，但不是同一種證據。不能由茶價下跌直接推定茶葉已遭污染，也不能用局部試驗概括所有長期風險。",
-          "sourceUrls": [
-            "https://www.ntepb.gov.tw/df_ufiles/sub8/南投縣垃圾處理及再生能源中心健康風險評估規劃及範疇說明會(定稿).pdf",
-            "https://news.pts.org.tw/article/830718"
-          ]
-        },
-        {
-          "speaker": "最近核對的補助進度",
-          "text": "11月18日報導仍有未撥款與執行方案分歧。本文列出原2+1與縣府3+1主張，並保留程序待核；沒有將承諾補助寫成已入帳。",
-          "sourceUrls": [
-            "https://www.sjtv.com.tw/articles/125076"
-          ]
-        }
-      ],
-      "question": "支持或反對之前，哪些環境、價格、執行進度資料應先公開？"
     },
     {
       "id": "taipei-shen-citizens-night-cancelled-20261126",
