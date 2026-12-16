@@ -1,11 +1,19 @@
 {
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "groups": [
     {
       "id": "daily-politics",
       "title": "今天，政治離你多近？",
       "intro": "先從買菜、喝茶與出門的一小步開始。",
       "cards": [
+        {
+          "title": "買垃圾袋，其實在付什麼錢？",
+          "summary": "一只專用袋把清運費和排出量連在一起。從家庭分類、購袋與一個36元的例子，看懂地方政府怎麼分攤垃圾處理費。",
+          "url": "topics/taipei-waste-bag-fee/",
+          "image": "assets/editorial-notes.svg",
+          "label": "制度解釋",
+          "date": "2026-12-16"
+        },
         {
           "title": "花蓮驗票差238票，結果與爭議要怎麼分開看？",
           "summary": "12月14日法院公布數字，游淑貞仍領先；從一張選票看懂查封、重新計票與後續救濟。",
