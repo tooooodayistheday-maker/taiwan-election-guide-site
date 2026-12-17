@@ -1,11 +1,19 @@
 {
-  "updated_at": "2026-12-16",
+  "updated_at": "2026-12-17",
   "groups": [
     {
       "id": "daily-politics",
       "title": "今天，政治離你多近？",
       "intro": "先從買菜、喝茶與出門的一小步開始。",
       "cards": [
+        {
+          "title": "租屋電費一度多少？先看帳單上的平均電價",
+          "summary": "租約寫每度幾元，還要核對適用時間、當期帳單與結算方式。從平均電價、公用度數到預收款，看懂房東與房客要對哪些資料。",
+          "url": "topics/rental-electricity-average-price/",
+          "image": "assets/editorial-notes.svg",
+          "label": "制度解釋",
+          "date": "2026-12-17"
+        },
         {
           "title": "買垃圾袋，其實在付什麼錢？",
           "summary": "一只專用袋把清運費和排出量連在一起。從家庭分類、購袋與一個36元的例子，看懂地方政府怎麼分攤垃圾處理費。",

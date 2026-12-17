@@ -1,7 +1,64 @@
 {
-  "checkedAt": "2026-12-16",
+  "checkedAt": "2026-12-17",
   "editorialNote": "近期選舉議題編選，非聲量或支持度排名；對話由本站整理，不是真實民眾留言。",
   "topics": [
+    {
+      "id": "rental-electricity-average-price-20261217",
+      "title": "租屋電費一度多少？先看帳單上的平均電價",
+      "shortTitle": "租屋電費與帳單透明",
+      "category": "生活政治",
+      "symbol": "◇",
+      "county": "臺南市",
+      "districts": [],
+      "relatedNames": [],
+      "date": "2026-12-17",
+      "checkedAt": "2026-12-17",
+      "articleUrl": "https://vote.tooooodayistheday.com/topics/rental-electricity-average-price/",
+      "summary": "租約寫每度幾元，還要核對適用時間、當期帳單與結算方式。從平均電價、公用度數到預收款，看懂房東與房客要對哪些資料。",
+      "steps": [
+        {
+          "speaker": "這是2024年的制度，不是今天宣布漲價",
+          "text": "內政部在2024年7月修正住宅租賃電費條款，臺南市法制處說明自同年7月15日起施行。內政部指出，過去部分出租人按最高級距收費，引發不合理收費爭議；修正目標是讓計費與資訊更透明。 這是主管機關對政策原因的說明，不代表每位房東都超收，也不能證明每位房客因此省了多少。本文在2026年12月17日回看制度，沒有宣稱今日有新電價或新稽查結果。",
+          "sourceUrls": [
+            "https://www.moi.gov.tw/news_content.aspx?n=145&s=317657&sms=9082",
+            "https://web.tainan.gov.tw/legal/News_Content.aspx?n=13647&s=8649099"
+          ]
+        },
+        {
+          "speaker": "按度收費，要核對這一期帳單",
+          "text": "依臺南市法制處說明，適用新制而按用電度數計費時，每度收費上限連到租屋處帳單的當期平均電價。不能只拿一個固定的每度金額，就判斷每一期都符合規定；若不按度計費，所收電費也有該期帳單總額的限制。 假設某期平均每度3元、某房間用100度，該房間這部分用電就是300元。這是自設算術例子，尚未加上依約分攤的屋內公用度數；3元不是全臺統一租屋電價。",
+          "sourceUrls": [
+            "https://web.tainan.gov.tw/legal/News_Content.aspx?n=13647&s=8649099",
+            "https://www.moi.gov.tw/News_toggle3.aspx?PageSize=30&_CSN=0&n=174&page=86&sms=9015"
+          ]
+        },
+        {
+          "speaker": "先預收可以怎麼核對？關鍵在結算",
+          "text": "房租按月繳，電費帳單的期間卻可能不同。內政部修正說明記錄業者及團體對計費期間的意見，表示電費繳納頻率、計收方式與溢收處理，可由雙方自行協議。這項彈性仍須配合計費上限。 內政部問答舉例，可先按約定單價預收，再依帳單平均電價定期結算、多退少補。這是可約定的做法，不是每份租約一律半年結算。雙方應留下每期度數、預收款及結算差額，才有辦法對帳。",
+          "sourceUrls": [
+            "https://www.moi.gov.tw/news_content.aspx?n=145&s=317657&sms=9082",
+            "https://www.moi.gov.tw/News_toggle3.aspx?PageSize=30&_CSN=0&n=174&page=86&sms=9015"
+          ]
+        },
+        {
+          "speaker": "走廊與共用設備的電，要分清楚",
+          "text": "內政部問答以分租套雅房說明：總表度數扣掉各房分表度數，再依約定分攤屋內公用度數，最後用當期平均電價計算。這需要總表與分表資料，也需要先講清楚分攤方式。 例如總表1000度，三房各用300度，差額是100度；若約定三房平分，每房約分攤33.3度。這是問答的示例，不能直接套成所有房屋的固定公用費。也不能把屋內公用度數與大樓公共設施電費混為一談。",
+          "sourceUrls": [
+            "https://www.moi.gov.tw/News_toggle3.aspx?PageSize=30&_CSN=0&n=174&page=86&sms=9015"
+          ]
+        },
+        {
+          "speaker": "先確認租約時間，再談個案是否超收",
+          "text": "臺南市法制處說明，施行前舊契約不溯及既往，但雙方可同意重新約定適用。內政部問答另指出，房客自行持台電帳單向台電繳費，並非房東代收代付，不適用這次新制的計費規定。不能省略這些條件。 房東須提供電費資訊，房客也可向台電申辦查詢租賃期間資料。本文未取得任何個別租約、電表或收款紀錄，無法判定某人超收；遇到爭議，應把租約、帳單及付款紀錄一併交由地方消費者服務中心或地政機關釐清。",
+          "sourceUrls": [
+            "https://web.tainan.gov.tw/legal/News_Content.aspx?n=13647&s=8649099",
+            "https://www.moi.gov.tw/news_content.aspx?n=145&s=317657&sms=9082",
+            "https://www.moi.gov.tw/News_toggle3.aspx?PageSize=30&_CSN=0&n=174&page=86&sms=9015"
+          ]
+        }
+      ],
+      "question": "電費單、分表度數與結算紀錄，怎樣公開才能讓雙方核對？"
+    },
     {
       "id": "taipei-waste-bag-fee-20261216",
       "title": "買垃圾袋，其實在付什麼錢？",
