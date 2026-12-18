@@ -1,11 +1,19 @@
 {
-  "updated_at": "2026-12-17",
+  "updated_at": "2026-12-18",
   "groups": [
     {
       "id": "daily-politics",
       "title": "今天，政治離你多近？",
       "intro": "先從買菜、喝茶與出門的一小步開始。",
       "cards": [
+        {
+          "title": "月票付1200元，剩下的交通費誰出？",
+          "summary": "乘客付的月票價，和政府補助是兩筆不同的錢。從上路時的公開資料，看懂個人省多少、公共支出怎麼分，以及還需要哪些帳目。",
+          "url": "topics/tpass-fare-subsidy-sharing/",
+          "image": "assets/editorial-notes.svg",
+          "label": "制度解釋",
+          "date": "2026-12-18"
+        },
         {
           "title": "租屋電費一度多少？先看帳單上的平均電價",
           "summary": "租約寫每度幾元，還要核對適用時間、當期帳單與結算方式。從平均電價、公用度數到預收款，看懂房東與房客要對哪些資料。",
