@@ -1,11 +1,19 @@
 {
-  "updated_at": "2026-12-18",
+  "updated_at": "2026-12-19",
   "groups": [
     {
       "id": "daily-politics",
       "title": "今天，政治離你多近？",
       "intro": "先從買菜、喝茶與出門的一小步開始。",
       "cards": [
+        {
+          "title": "高中職免學費，為何註冊單還要繳錢？",
+          "summary": "免學費減掉的是學費項目，雜費、書籍或住宿等支出仍須分開看。讀懂減免範圍，也才能討論教育資源如何照顧不同家庭。",
+          "url": "topics/senior-high-tuition-and-school-fees/",
+          "image": "assets/editorial-notes.svg",
+          "label": "制度解釋",
+          "date": "2026-12-19"
+        },
         {
           "title": "月票付1200元，剩下的交通費誰出？",
           "summary": "乘客付的月票價，和政府補助是兩筆不同的錢。從上路時的公開資料，看懂個人省多少、公共支出怎麼分，以及還需要哪些帳目。",
