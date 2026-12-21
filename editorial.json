@@ -1,11 +1,19 @@
 {
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "groups": [
     {
       "id": "daily-politics",
       "title": "今天，政治離你多近？",
       "intro": "先從買菜、喝茶與出門的一小步開始。",
       "cards": [
+        {
+          "title": "地方說編了預算，代表錢已經花了嗎？",
+          "summary": "修路、學校設備與地方服務，都要看錢走到哪一步。從預算案、法定預算到決算審核，分清計畫額度、實際執行與成果，才知道該向誰問哪些資料。",
+          "url": "topics/local-budget-proposal-and-final-accounts/",
+          "image": "assets/editorial-notes.svg",
+          "label": "制度解釋",
+          "date": "2026-12-21"
+        },
         {
           "title": "水用得少，為什麼帳單還有基本費？",
           "summary": "水費不只看用了幾度。把水表口徑、用水量與主管機關的核定責任分開，才能讀懂家庭支出，也問清楚供水品質與成本。",

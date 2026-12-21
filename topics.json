@@ -1,7 +1,54 @@
 {
-  "checkedAt": "2026-12-20",
+  "checkedAt": "2026-12-21",
   "editorialNote": "近期選舉議題編選，非聲量或支持度排名；對話由本站整理，不是真實民眾留言。",
   "topics": [
+    {
+      "id": "local-budget-proposal-and-final-accounts-20261221",
+      "title": "地方說編了預算，代表錢已經花了嗎？",
+      "shortTitle": "預算與決算分開看",
+      "category": "生活政治",
+      "symbol": "◇",
+      "county": "基隆市",
+      "districts": [],
+      "relatedNames": [],
+      "date": "2026-12-21",
+      "checkedAt": "2026-12-21",
+      "articleUrl": "https://vote.tooooodayistheday.com/topics/local-budget-proposal-and-final-accounts/",
+      "summary": "修路、學校設備與地方服務，都要看錢走到哪一步。從預算案、法定預算到決算審核，分清計畫額度、實際執行與成果，才知道該向誰問哪些資料。",
+      "steps": [
+        {
+          "speaker": "先問：是提出計畫，還是已完成審議？",
+          "text": "預算法把未經立法程序的預算稱為預算案，經程序公布後才稱法定預算。地方制度法則規定縣市政府提出總預算案、議會審議及政府發布的程序。看到「編列」兩字，仍要查清是哪個階段。 例如市府說要改善學校設備，居民可以先查預算案項目與議會審議結果。這是追蹤方式，不代表基隆市今天已有這筆新計畫；本篇是2026年12月21日整理既有制度。",
+          "sourceUrls": [
+            "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=T0020001",
+            "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0040003"
+          ]
+        },
+        {
+          "speaker": "有額度，還要問用途與優先順序",
+          "text": "地方制度法第41條要求預算審議注重支出規模、預算餘絀、計畫績效與優先順序。這些不是只看總金額就能回答的問題；同一筆錢要修哪段路、照顧哪些學校，會影響不同居民。 政府提出計畫，議會審議配置，居民則可追問需求依據與預期成果。本文沒有取得本次個別機關或議員的具體說法，不替任何人推定支持、反對或失職。",
+          "sourceUrls": [
+            "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0040003"
+          ]
+        },
+        {
+          "speaker": "四個月與三個月，說的是查帳時程",
+          "text": "地方制度法第42條規定，縣市決算案在會計年度結束後四個月內送審計機關；審計機關在收到後三個月內完成審核，提出最終審定數額表及決算審核報告給議會。兩段期限的起算點不同。 所以，預算公布與決算審核不是同一天的事。這些月份是法定作業期限，不能拿來證明某項工程已驗收、款項已付清，或任何縣市已準時完成；個案仍須查送達與公告紀錄。",
+          "sourceUrls": [
+            "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0040003"
+          ]
+        },
+        {
+          "speaker": "金額差多少，與服務做好沒，要分開查",
+          "text": "假設同一年度、同一範圍的核定額度是100萬元，另有資料確認支出80萬元，相差20萬元。這只是自設算術例子；不能直接把差額說成浪費、節省或弊案，也不能只憑80%就認定工程完成八成。 要判斷生活是否改善，還需執行明細、差異原因與服務成果，例如道路驗收及後續維護紀錄。法條能確認權責與程序，不能代替這些實績；本次未核對個別計畫決算、審計缺失或居民滿意度。",
+          "sourceUrls": [
+            "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=T0020001",
+            "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0040003"
+          ]
+        }
+      ],
+      "question": "地方宣布編列經費後，居民如何追蹤審議、執行與服務成果？"
+    },
     {
       "id": "water-bill-basic-and-usage-fees-20261220",
       "title": "水用得少，為什麼帳單還有基本費？",
