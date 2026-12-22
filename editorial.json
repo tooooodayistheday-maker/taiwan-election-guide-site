@@ -1,11 +1,19 @@
 {
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "groups": [
     {
       "id": "daily-politics",
       "title": "今天，政治離你多近？",
       "intro": "先從買菜、喝茶與出門的一小步開始。",
       "cards": [
+        {
+          "title": "租金補貼送出後，為什麼還不能當成每月收入？",
+          "summary": "從送出申請、家庭範圍到補貼上限，分清哪些是受理條件、哪些還要審查，安排家庭支出才不會把尚未核定的錢先算進來。",
+          "url": "topics/rent-subsidy-application-and-approval/",
+          "image": "assets/editorial-notes.svg",
+          "label": "制度解釋",
+          "date": "2026-12-22"
+        },
         {
           "title": "地方說編了預算，代表錢已經花了嗎？",
           "summary": "修路、學校設備與地方服務，都要看錢走到哪一步。從預算案、法定預算到決算審核，分清計畫額度、實際執行與成果，才知道該向誰問哪些資料。",
