@@ -1,7 +1,54 @@
 {
-  "checkedAt": "2026-12-22",
+  "checkedAt": "2026-12-23",
   "editorialNote": "近期選舉議題編選，非聲量或支持度排名；對話由本站整理，不是真實民眾留言。",
   "topics": [
+    {
+      "id": "pedestrian-yield-distance-and-evidence-20261223",
+      "title": "停讓行人的3公尺，能當成直接通過的保證嗎？",
+      "shortTitle": "停讓行人與距離判斷",
+      "category": "生活政治",
+      "symbol": "◇",
+      "county": "臺北市",
+      "districts": [],
+      "relatedNames": [],
+      "date": "2026-12-23",
+      "checkedAt": "2026-12-23",
+      "articleUrl": "https://vote.tooooodayistheday.com/topics/pedestrian-yield-distance-and-evidence/",
+      "summary": "通勤轉彎時，不能只靠心算距離決定是否停讓。從駕駛的主張與法院核對的影像，看懂3公尺的用途，以及行人停步為何不一定代表讓車先走。",
+      "steps": [
+        {
+          "speaker": "先看路口的人車互動",
+          "text": "買菜、上學或轉彎通勤，同一個路口會同時遇到步行與開車的人。兩份判決處理的都是行人穿越時，駕駛是否停讓的爭議；重點是實際通行過程。 高雄案發生於2025年8月，臺北案發生於2026年3月，判決都在2026年11月作成。今天回看制度與證據，並非宣布新的交通規定。",
+          "sourceUrls": [
+            "https://judgment.judicial.gov.tw/FJUD/printData.aspx?id=KSBA,115,%E4%BA%A4%E4%B8%8A,170,20261116,1",
+            "https://judgment.judicial.gov.tw/FJUD/printData.aspx?id=TPTA,115,%E4%BA%A4,1273,20261118,1"
+          ]
+        },
+        {
+          "speaker": "3公尺是怎樣的數字？",
+          "text": "高雄案駕駛主張已保持3.6公尺，並質疑標線尺寸沒有實測。法院引述警政署取締指引：無人指揮路口，以行人行進方向約一個車道寬、約3公尺內，並且車輛前懸進入穿越道，作為取締基準。 該判決說明，這是便於執法的內部指引；法官仍須依個案判斷，不能把超過3公尺理解成任何情況都能直接通過的保證。",
+          "sourceUrls": [
+            "https://judgment.judicial.gov.tw/FJUD/printData.aspx?id=KSBA,115,%E4%BA%A4%E4%B8%8A,170,20261116,1"
+          ]
+        },
+        {
+          "speaker": "行人停下來，就表示讓車嗎？",
+          "text": "臺北案機車駕駛主張已有減速、準備禮讓。法院核對連續畫面：行人原已起步，機車接近並通過前方時，行人才停止前進，不能單憑停步認定對方主動讓車。 法院綜合影片、相對位置及距離，認定未停讓，駁回駕駛的訴訟。對日常用路而言，解讀對方動作時，也要看動作前後發生了什麼。",
+          "sourceUrls": [
+            "https://judgment.judicial.gov.tw/FJUD/printData.aspx?id=TPTA,115,%E4%BA%A4,1273,20261118,1"
+          ]
+        },
+        {
+          "speaker": "個案證據與制度成效要分開問",
+          "text": "兩案都呈現駕駛對距離或減速的說法，以及法院如何核對影像。若只看一張截圖，可能漏掉行人起步、車輛接近與停步的順序；本次整理也沒有重新勘驗原始影片。 這兩份判決不能證明全臺路口都採相同判斷，也不能算出停讓政策減少多少事故。討論治理成效，仍須另查事故、車流及路口改善資料；本次未取得這些統計，不推論成效。",
+          "sourceUrls": [
+            "https://judgment.judicial.gov.tw/FJUD/printData.aspx?id=KSBA,115,%E4%BA%A4%E4%B8%8A,170,20261116,1",
+            "https://judgment.judicial.gov.tw/FJUD/printData.aspx?id=TPTA,115,%E4%BA%A4,1273,20261118,1"
+          ]
+        }
+      ],
+      "question": "停讓行人的距離數字，與法院判斷有沒有真正讓行人先行，有什麼差別？"
+    },
     {
       "id": "rent-subsidy-application-and-approval-20261222",
       "title": "租金補貼送出後，為什麼還不能當成每月收入？",

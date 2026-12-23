@@ -1,11 +1,19 @@
 {
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "groups": [
     {
       "id": "daily-politics",
       "title": "今天，政治離你多近？",
       "intro": "先從買菜、喝茶與出門的一小步開始。",
       "cards": [
+        {
+          "title": "停讓行人的3公尺，能當成直接通過的保證嗎？",
+          "summary": "通勤轉彎時，不能只靠心算距離決定是否停讓。從駕駛的主張與法院核對的影像，看懂3公尺的用途，以及行人停步為何不一定代表讓車先走。",
+          "url": "topics/pedestrian-yield-distance-and-evidence/",
+          "image": "assets/editorial-notes.svg",
+          "label": "制度解釋",
+          "date": "2026-12-23"
+        },
         {
           "title": "租金補貼送出後，為什麼還不能當成每月收入？",
           "summary": "從送出申請、家庭範圍到補貼上限，分清哪些是受理條件、哪些還要審查，安排家庭支出才不會把尚未核定的錢先算進來。",
