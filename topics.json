@@ -1,7 +1,55 @@
 {
-  "checkedAt": "2026-12-23",
+  "checkedAt": "2026-12-24",
   "editorialNote": "近期選舉議題編選，非聲量或支持度排名；對話由本站整理，不是真實民眾留言。",
   "topics": [
+    {
+      "id": "summer-electricity-season-and-consumption-20261224",
+      "title": "電費變多，是季節費率還是用電變多？",
+      "shortTitle": "夏月電價與用電量",
+      "category": "生活政治",
+      "symbol": "◇",
+      "county": "臺北市",
+      "districts": [],
+      "relatedNames": [],
+      "date": "2026-12-24",
+      "checkedAt": "2026-12-24",
+      "articleUrl": "https://vote.tooooodayistheday.com/topics/summer-electricity-season-and-consumption/",
+      "summary": "帳單增加可能同時包含用電變多與季節費率差異。用政府過往說明，拆開兩種原因，也看懂平均數不能直接套到自己家。",
+      "steps": [
+        {
+          "speaker": "先拆開電量與價格",
+          "text": "冷氣開得久，用電量可能增加；季節不同，適用的費率也可能不同。只比較兩期應繳總額，無法判斷各自影響多少。這是家庭支出問題，也涉及公共事業如何說明收費。 2024年5月31日的經濟部刊載台電說明與公視報導，都把季節轉換和另行調整電價分開。本文在2026年12月24日回看這個區別，未宣稱今天宣布新費率。",
+          "sourceUrls": [
+            "https://news.pts.org.tw/article/697959",
+            "https://www.moea.gov.tw/Mns/populace/news/News.aspx?kind=1&menu_id=40&news_id=114974"
+          ]
+        },
+        {
+          "speaker": "政府為什麼設季節差異？",
+          "text": "依2024年公視引述台電的說明，夏季用電需求增加，需要更多發電機組因應，供電成本也上升；季節電價用來反映供電成本差異。這是供電方的政策解釋，本文未獨立稽核成本。 兩份資料都以每年6至9月說明住宅夏月背景。閱讀時仍須分清歷史制度與當期適用費率，不能拿舊新聞中的價格或占比，直接算2026年的帳單。",
+          "sourceUrls": [
+            "https://news.pts.org.tw/article/697959",
+            "https://www.moea.gov.tw/Mns/populace/news/News.aspx?kind=1&menu_id=40&news_id=114974"
+          ]
+        },
+        {
+          "speaker": "430元是舊統計，不是每戶加收",
+          "text": "2024年台電說明引用2023年資料：非夏月平均每戶每月301度，夏月413度，平均電費差約430元。其中314元歸因於用電增加，116元歸因於季節費率差異。 314加116等於430；這個拆分提醒我們，總額增加不全是單價變動。它是台電當時的平均估算，不是每戶固定加收430元，也不是2026年家庭預算的保證值。本文未取得逐戶資料重算。",
+          "sourceUrls": [
+            "https://www.moea.gov.tw/Mns/populace/news/News.aspx?kind=1&menu_id=40&news_id=114974"
+          ]
+        },
+        {
+          "speaker": "家庭與公共討論可以怎麼核對？",
+          "text": "從家庭角度，關心的是實付總額；供電方則用季節成本解釋制度。公視報導中的社區總幹事說明改用感應燈、電風扇等做法，呈現使用者如何管理支出。本文建議核對計費期間、實際用電度數與適用費率，才能比較帳單。 本次沒有蒐集個別家庭帳單，也未驗證最新各級距單價、跨季帳期算法或任何家庭的節電成效。因此只能解釋閱讀方法，不能判定某張帳單收錯，或斷言每個家庭都因這套制度受益。",
+          "sourceUrls": [
+            "https://news.pts.org.tw/article/697959",
+            "https://www.moea.gov.tw/Mns/populace/news/News.aspx?kind=1&menu_id=40&news_id=114974"
+          ]
+        }
+      ],
+      "question": "比較電費時，怎樣同時交代用電量、計費期間與費率，才能讓家庭核對？"
+    },
     {
       "id": "pedestrian-yield-distance-and-evidence-20261223",
       "title": "停讓行人的3公尺，能當成直接通過的保證嗎？",

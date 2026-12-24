@@ -1,11 +1,19 @@
 {
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "groups": [
     {
       "id": "daily-politics",
       "title": "今天，政治離你多近？",
       "intro": "先從買菜、喝茶與出門的一小步開始。",
       "cards": [
+        {
+          "title": "電費變多，是季節費率還是用電變多？",
+          "summary": "帳單增加可能同時包含用電變多與季節費率差異。用政府過往說明，拆開兩種原因，也看懂平均數不能直接套到自己家。",
+          "url": "topics/summer-electricity-season-and-consumption/",
+          "image": "assets/editorial-notes.svg",
+          "label": "制度解釋",
+          "date": "2026-12-24"
+        },
         {
           "title": "停讓行人的3公尺，能當成直接通過的保證嗎？",
           "summary": "通勤轉彎時，不能只靠心算距離決定是否停讓。從駕駛的主張與法院核對的影像，看懂3公尺的用途，以及行人停步為何不一定代表讓車先走。",
