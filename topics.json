@@ -1,7 +1,56 @@
 {
-  "checkedAt": "2026-12-24",
+  "checkedAt": "2026-12-25",
   "editorialNote": "近期選舉議題編選，非聲量或支持度排名；對話由本站整理，不是真實民眾留言。",
   "topics": [
+    {
+      "id": "student-insurance-premium-sharing-20261225",
+      "title": "學生團保的保費，政府和家長怎麼分？",
+      "shortTitle": "學生團保與家庭支出",
+      "category": "生活政治",
+      "symbol": "◇",
+      "county": "臺北市",
+      "districts": [],
+      "relatedNames": [],
+      "date": "2026-12-25",
+      "checkedAt": "2026-12-25",
+      "articleUrl": "https://vote.tooooodayistheday.com/topics/student-insurance-premium-sharing/",
+      "summary": "註冊單上的團保費有政府分擔，但保費補助不等於醫療費全賠。從一般分攤、全額補助到給付範圍，讀懂這筆教育支出。",
+      "steps": [
+        {
+          "speaker": "註冊單上的保費，背後有公共分擔",
+          "text": "孩子註冊時繳的團保費，牽涉家庭支出，也牽涉政府如何分攤風險。國教署2026年8月18日說明，這是高中以下學生及幼兒的政策性保險，用來減輕事故或疾病帶來的經濟壓力。 本文在12月25日整理既有制度，並非今天新增補助。國教署強調互助與普及保障；從家庭角度，仍要把繳多少保費、哪些費用能申請給付分開確認。",
+          "sourceUrls": [
+            "https://www.k12ea.gov.tw/Tw/News/K12eaNewsDetail?filter=9F92BBB7-0251-4CB7-BF06-82385FD996A0&id=3e3a7f50-6d2c-49b9-8afb-9bd909681b5c",
+            "https://edu.law.moe.gov.tw/LawContent.aspx?id=GL001776"
+          ]
+        },
+        {
+          "speaker": "三分之一，是保費比例",
+          "text": "國教署說明，一般保費由主管機關補助三分之一，其餘三分之二由家長或法定代理人分兩學期繳納；條例第10條也規定主管機關的補助比例。 若只用300元作算術示例，政府分擔100元，家庭分擔200元。300元不是本學年公告保費，也不是要求每戶繳這個數字；比例分攤的是保費，不能解讀為政府負擔每張醫療帳單的三分之一。",
+          "sourceUrls": [
+            "https://www.k12ea.gov.tw/Tw/News/K12eaNewsDetail?filter=9F92BBB7-0251-4CB7-BF06-82385FD996A0&id=3e3a7f50-6d2c-49b9-8afb-9bd909681b5c",
+            "https://edu.law.moe.gov.tw/LawContent.aspx?id=GL001776"
+          ]
+        },
+        {
+          "speaker": "全額補助保費，仍有資格審核",
+          "text": "條例第11條另列全額補助對象，包括低收入戶成員、具有原住民身分者，以及符合規定的重度以上身心障礙者或其子女等；偏遠與離島部分也有特定範圍，不能只靠住址印象認定。 要保單位須審核證明文件、造冊並循程序辦理。家庭可向學校核對適用身分與所需文件；全額補助指保費，不代表所有醫療支出都能全額理賠。本文未核對各縣市額外加碼措施。",
+          "sourceUrls": [
+            "https://edu.law.moe.gov.tw/LawContent.aspx?id=GL001776",
+            "https://www.k12ea.gov.tw/Tw/News/K12eaNewsDetail?filter=9F92BBB7-0251-4CB7-BF06-82385FD996A0&id=3e3a7f50-6d2c-49b9-8afb-9bd909681b5c"
+          ]
+        },
+        {
+          "speaker": "有團保，還要看給付範圍",
+          "text": "條例第14條把住院醫療、傷害門診等列入醫療給付；第17條另列不給付項目，例如一般疾病門診、診斷書等費用，並有法定例外。不能只憑「看過醫生」就推定能領多少錢。 國教署提出重大事故快速理賠與專人協助機制，這是服務安排，不是每件申請都已獲准的成果證據。本次未蒐集理賠天數、拒賠原因或家庭負擔統計，也未核對當學年各項給付限額；可要求公開這些資料，檢查保障是否容易使用。",
+          "sourceUrls": [
+            "https://edu.law.moe.gov.tw/LawContent.aspx?id=GL001776",
+            "https://www.k12ea.gov.tw/Tw/News/K12eaNewsDetail?filter=9F92BBB7-0251-4CB7-BF06-82385FD996A0&id=3e3a7f50-6d2c-49b9-8afb-9bd909681b5c"
+          ]
+        }
+      ],
+      "question": "學校如何把保費分攤、補助資格與理賠限制說清楚，讓家庭核對？"
+    },
     {
       "id": "summer-electricity-season-and-consumption-20261224",
       "title": "電費變多，是季節費率還是用電變多？",

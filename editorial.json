@@ -1,11 +1,19 @@
 {
-  "updated_at": "2026-12-24",
+  "updated_at": "2026-12-25",
   "groups": [
     {
       "id": "daily-politics",
       "title": "今天，政治離你多近？",
       "intro": "先從買菜、喝茶與出門的一小步開始。",
       "cards": [
+        {
+          "title": "學生團保的保費，政府和家長怎麼分？",
+          "summary": "註冊單上的團保費有政府分擔，但保費補助不等於醫療費全賠。從一般分攤、全額補助到給付範圍，讀懂這筆教育支出。",
+          "url": "topics/student-insurance-premium-sharing/",
+          "image": "assets/editorial-notes.svg",
+          "label": "制度解釋",
+          "date": "2026-12-25"
+        },
         {
           "title": "電費變多，是季節費率還是用電變多？",
           "summary": "帳單增加可能同時包含用電變多與季節費率差異。用政府過往說明，拆開兩種原因，也看懂平均數不能直接套到自己家。",
