@@ -1,11 +1,19 @@
 {
-  "updated_at": "2026-12-25",
+  "updated_at": "2026-12-26",
   "groups": [
     {
       "id": "daily-politics",
       "title": "今天，政治離你多近？",
       "intro": "先從買菜、喝茶與出門的一小步開始。",
       "cards": [
+        {
+          "title": "廚餘怎麼分，為什麼換個縣市就不同？",
+          "summary": "同樣是剩菜、茶渣，分類要配合後端設備與用途。從兩地官方說明，看懂生熟分流、瀝乾與去除包裝的理由。",
+          "url": "topics/food-waste-sorting-and-local-treatment/",
+          "image": "assets/editorial-notes.svg",
+          "label": "制度解釋",
+          "date": "2026-12-26"
+        },
         {
           "title": "學生團保的保費，政府和家長怎麼分？",
           "summary": "註冊單上的團保費有政府分擔，但保費補助不等於醫療費全賠。從一般分攤、全額補助到給付範圍，讀懂這筆教育支出。",

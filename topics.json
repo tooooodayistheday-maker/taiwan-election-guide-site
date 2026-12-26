@@ -1,7 +1,56 @@
 {
-  "checkedAt": "2026-12-25",
+  "checkedAt": "2026-12-26",
   "editorialNote": "近期選舉議題編選，非聲量或支持度排名；對話由本站整理，不是真實民眾留言。",
   "topics": [
+    {
+      "id": "food-waste-sorting-and-local-treatment-20261226",
+      "title": "廚餘怎麼分，為什麼換個縣市就不同？",
+      "shortTitle": "廚餘分類與後端處理",
+      "category": "生活政治",
+      "symbol": "◇",
+      "county": "臺中市",
+      "districts": [],
+      "relatedNames": [],
+      "date": "2026-12-26",
+      "checkedAt": "2026-12-26",
+      "articleUrl": "https://vote.tooooodayistheday.com/topics/food-waste-sorting-and-local-treatment/",
+      "summary": "同樣是剩菜、茶渣，分類要配合後端設備與用途。從兩地官方說明，看懂生熟分流、瀝乾與去除包裝的理由。",
+      "steps": [
+        {
+          "speaker": "先問送去哪，再看怎麼分",
+          "text": "廚餘回收牽涉清運與處理設施，不能只靠食物能不能吃來分類。臺中官方頁要求生熟分流，列出生廚餘送外埔作厭氧醱酵，產生沼氣發電；南投官方頁則說明家戶生熟廚餘納入堆肥體系。 本文在2026年12月26日整理制度背景，並非今天新增政策。兩頁反映各自處理安排，不能把其中一張表直接當作全臺標準。",
+          "sourceUrls": [
+            "https://recycle.epb.taichung.gov.tw/recying/recying_15.asp",
+            "https://www.ntepb.gov.tw/sub/content/index.aspx?Parser=1,19,440,324,366"
+          ]
+        },
+        {
+          "speaker": "茶渣和茶包，不能只看名稱相近",
+          "text": "臺中頁將茶葉渣、咖啡渣列為生廚餘，提醒勿放熟廚餘桶；茶葉包、咖啡包則列入一般垃圾。南投頁把咖啡渣列為可回收廚餘，咖啡包、茶葉包列為不可回收廚餘。 對家庭而言，要同時辨認內容物與包裝，也要看交付哪一桶。遇到複合材質或分類表沒寫清楚的物品，先向當地清潔隊確認；本文未逐項核實所有容器與食材。",
+          "sourceUrls": [
+            "https://recycle.epb.taichung.gov.tw/recying/recying_15.asp",
+            "https://www.ntepb.gov.tw/sub/content/index.aspx?Parser=1,19,440,324,366"
+          ]
+        },
+        {
+          "speaker": "瀝乾與去雜質，是前端共同工作",
+          "text": "兩地頁面都要求先瀝水，避免塑膠袋、竹筷或牙籤等混入。臺中建議自備容器再倒入回收桶；南投說明瀝乾可減少滲出水、異味及清運重量。 政府著重後端處理品質，家庭則需要簡單一致的交付方式。可要求分類表清楚寫出哪些要拆包、哪些另交；本次未取得清運成本或異物退運率，不能換算成每戶省多少錢。",
+          "sourceUrls": [
+            "https://recycle.epb.taichung.gov.tw/recying/recying_15.asp",
+            "https://www.ntepb.gov.tw/sub/content/index.aspx?Parser=1,19,440,324,366"
+          ]
+        },
+        {
+          "speaker": "看見年份，也要追問資料有沒有更新",
+          "text": "臺中頁的民國108年是2019年，說的是生廚餘擴大收運時點；南投頁的115年是2026年，說的是當地家戶廚餘不再作養豬飼料的起日。兩個日期指不同安排，不能拼成全臺同一天改制。 臺中頁未標示更新日期，且仍保留養豬場名單入口，本文不據此推定目前熟廚餘實際流向。尚待地方公開近期去向、處理量與分類表版本；頁上說明也不能證明每天收運都已照計畫完成。",
+          "sourceUrls": [
+            "https://recycle.epb.taichung.gov.tw/recying/recying_15.asp",
+            "https://www.ntepb.gov.tw/sub/content/index.aspx?Parser=1,19,440,324,366"
+          ]
+        }
+      ],
+      "question": "地方政府能否把分類表、實際去向與更新日期一起公開，讓居民容易照做？"
+    },
     {
       "id": "student-insurance-premium-sharing-20261225",
       "title": "學生團保的保費，政府和家長怎麼分？",
