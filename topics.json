@@ -1,7 +1,55 @@
 {
-  "checkedAt": "2026-12-26",
+  "checkedAt": "2026-12-27",
   "editorialNote": "近期選舉議題編選，非聲量或支持度排名；對話由本站整理，不是真實民眾留言。",
   "topics": [
+    {
+      "id": "social-housing-leasing-and-management-20261227",
+      "title": "包租和代管，租客到底跟誰簽約？",
+      "shortTitle": "包租代管的分工與成效",
+      "category": "生活政治",
+      "symbol": "◇",
+      "county": "臺北市",
+      "districts": [],
+      "relatedNames": [],
+      "date": "2026-12-27",
+      "checkedAt": "2026-12-27",
+      "articleUrl": "https://vote.tooooodayistheday.com/topics/social-housing-leasing-and-management/",
+      "summary": "同樣有業者協助，包租與代管的簽約對象不同。政策成效也要分清累計媒合戶次、現有契約與實際服務品質。",
+      "steps": [
+        {
+          "speaker": "找到房子後，還需要有人處理居住問題",
+          "text": "政府透過租屋業者，把民間住宅納入社會住宅服務。內政部2023年的說明強調，媒合後仍應有專業人員協助修繕與居住問題。這是政策期待，不能直接證明每戶都獲得同樣服務。 本次在2026年12月27日整理制度背景。對租客而言，簽約前可先確認管理窗口、報修方式與處理紀錄如何提供；本文沒有調查個別業者的履約情形。",
+          "sourceUrls": [
+            "https://www.moi.gov.tw/News_Content.aspx?n=4&s=296791&sms=9009",
+            "https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=56675&pid=264069"
+          ]
+        },
+        {
+          "speaker": "先看租約上的雙方是誰",
+          "text": "立法院2026年7月研究區分：包租由業者先向屋主承租，再轉租給房客；代管則由業者協助屋主與房客直接簽約，並提供管理服務。 因此，看到同一家業者服務，仍要確認是哪一種模式。報修由誰受理、費用怎麼分擔，應核對適用契約及規定；僅憑「包租代管」四字，不能判定所有維修都由業者付錢。",
+          "sourceUrls": [
+            "https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=56675&pid=264069",
+            "https://www.moi.gov.tw/News_Content.aspx?n=4&s=296791&sms=9009"
+          ]
+        },
+        {
+          "speaker": "26.56%是媒合戶次占比",
+          "text": "研究彙整2017年至2025年底第1至第5期計畫：包租累計52,650戶次、占26.56%；代管145,612戶次、占73.44%。這說明歷年媒合結構偏向代管。 分母是兩種模式累計媒合戶次的合計，不是全臺出租住宅，也不是目前仍有效的獨立住戶數。相同住宅可能在不同期間被計入，不能把累計媒合直接解讀為新增了多少間房。",
+          "sourceUrls": [
+            "https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=56675&pid=264069"
+          ]
+        },
+        {
+          "speaker": "服務做得如何，還要看後續資料",
+          "text": "內政部著重房東願意釋出住宅、業者提供專業協助；立法院研究則提醒，包租占比偏低，並建議加強業者能力與社福資源合作。兩份文件的角色與觀察時點不同。 可繼續追問報修等待多久、糾紛如何結案、弱勢租戶是否接上需要的服務。本次未取得這些全國一致統計，也未核實各地最新補助金額；不能只靠媒合總量，就判定居住品質已改善。",
+          "sourceUrls": [
+            "https://www.moi.gov.tw/News_Content.aspx?n=4&s=296791&sms=9009",
+            "https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=56675&pid=264069"
+          ]
+        }
+      ],
+      "question": "政府如何讓租客看懂簽約關係，也讓民眾查到媒合後的服務成果？"
+    },
     {
       "id": "food-waste-sorting-and-local-treatment-20261226",
       "title": "廚餘怎麼分，為什麼換個縣市就不同？",

@@ -1,11 +1,19 @@
 {
-  "updated_at": "2026-12-26",
+  "updated_at": "2026-12-27",
   "groups": [
     {
       "id": "daily-politics",
       "title": "今天，政治離你多近？",
       "intro": "先從買菜、喝茶與出門的一小步開始。",
       "cards": [
+        {
+          "title": "包租和代管，租客到底跟誰簽約？",
+          "summary": "同樣有業者協助，包租與代管的簽約對象不同。政策成效也要分清累計媒合戶次、現有契約與實際服務品質。",
+          "url": "topics/social-housing-leasing-and-management/",
+          "image": "assets/editorial-notes.svg",
+          "label": "制度解釋",
+          "date": "2026-12-27"
+        },
         {
           "title": "廚餘怎麼分，為什麼換個縣市就不同？",
           "summary": "同樣是剩菜、茶渣，分類要配合後端設備與用途。從兩地官方說明，看懂生熟分流、瀝乾與去除包裝的理由。",
