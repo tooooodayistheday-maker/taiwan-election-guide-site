@@ -1,11 +1,19 @@
 {
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "groups": [
     {
       "id": "daily-politics",
       "title": "今天，政治離你多近？",
       "intro": "先從買菜、喝茶與出門的一小步開始。",
       "cards": [
+        {
+          "title": "區間測速量的是什麼，準不準又由誰把關？",
+          "summary": "區間測速用一段路的距離和通行時間計算平均速率。道路管理的安全目標、設備檢定是否合格，以及實際事故是否減少，需要不同證據回答。",
+          "url": "topics/average-speed-enforcement-and-measurement/",
+          "image": "assets/editorial-notes.svg",
+          "label": "制度解釋",
+          "date": "2026-12-28"
+        },
         {
           "title": "包租和代管，租客到底跟誰簽約？",
           "summary": "同樣有業者協助，包租與代管的簽約對象不同。政策成效也要分清累計媒合戶次、現有契約與實際服務品質。",

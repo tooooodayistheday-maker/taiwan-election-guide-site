@@ -1,7 +1,62 @@
 {
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "editorialNote": "近期選舉議題編選，非聲量或支持度排名；對話由本站整理，不是真實民眾留言。",
   "topics": [
+    {
+      "id": "average-speed-enforcement-and-measurement-20261228",
+      "title": "區間測速量的是什麼，準不準又由誰把關？",
+      "shortTitle": "區間測速與計量把關",
+      "category": "生活政治",
+      "symbol": "◇",
+      "county": "彰化縣",
+      "districts": [],
+      "relatedNames": [],
+      "date": "2026-12-28",
+      "checkedAt": "2026-12-28",
+      "articleUrl": "https://vote.tooooodayistheday.com/topics/average-speed-enforcement-and-measurement/",
+      "summary": "區間測速用一段路的距離和通行時間計算平均速率。道路管理的安全目標、設備檢定是否合格，以及實際事故是否減少，需要不同證據回答。",
+      "steps": [
+        {
+          "speaker": "從一個測速點，改為觀察一段路",
+          "text": "彰化縣警察局2020年的台61線公告指出，全線通車後為保障行車安全而建置設備，管理範圍由單點擴大到路段。這是警方當時說明的安全目標，不能直接當成事故已減少的成果。 本文於2026年12月28日整理歷史制度。當年的西濱彰化段案例，不代表目前設備、路段範圍或速限仍相同；開車仍須看現場標誌。",
+          "sourceUrls": [
+            "https://www.chpb.gov.tw/Announcement/C002100?ID=07f035c8-f623-4132-8455-1e88594189ba&PageIndex=31&PageType=1"
+          ]
+        },
+        {
+          "speaker": "算的是平均，不是每一刻的車速",
+          "text": "技術規範定義，系統以通行距離除以通行時間，換算成每小時公里數。起點和終點的影像與時間紀錄，是計算依據。 純粹示範：走完6公里花6分鐘，換算平均每小時60公里。這不是任何路段的合法通行時間建議；相同平均值也可能包含不同的途中速度變化，不能據此認為每一刻都沒有超速。",
+          "sourceUrls": [
+            "https://www.bsmi.gov.tw/wSite/laws/review.jsp?ctNode=8328&lawId=52c50c9074fe4a1e017543afc8b407e2",
+            "https://www.chpb.gov.tw/Announcement/C002100?ID=07f035c8-f623-4132-8455-1e88594189ba&PageIndex=31&PageType=1"
+          ]
+        },
+        {
+          "speaker": "計算公式之外，設備也需要接受檢驗",
+          "text": "標準檢驗局的說明指出，檢定會使用經校正的車載儀器，實際開車比對量測結果。技術規範也要求通行距離證明、設備文件與校時紀錄；有公式不等於設備自然準確。 規範是檢驗的依據，不是每台設備都已合格的證明。本次沒有取得特定測速設備的檢定證書或故障紀錄，因此不判斷個別設備是否符合規定。",
+          "sourceUrls": [
+            "https://www.bsmi.gov.tw/wSite/ct?ctNode=8321&mp=1&xItem=91407",
+            "https://www.bsmi.gov.tw/wSite/laws/review.jsp?ctNode=8328&lawId=52c50c9074fe4a1e017543afc8b407e2"
+          ]
+        },
+        {
+          "speaker": "設備容許誤差，不能當成駕駛加速額度",
+          "text": "標準檢驗局以測試車實際平均時速100公里為例，說明量測落在96至102公里之間才符合其所述檢定公差。這個範圍描述儀器的合格條件。 它不是道路速限，也不是一律可以超速多少才會被告發的承諾。對用路人而言，應依道路速限行駛；本文不由檢定公差推算個案裁罰結果。",
+          "sourceUrls": [
+            "https://www.bsmi.gov.tw/wSite/ct?ctNode=8321&mp=1&xItem=91407"
+          ]
+        },
+        {
+          "speaker": "量得準與有沒有改善安全，要分開查",
+          "text": "警方說明為何需要管理車速，計量主管機關說明如何檢驗準確性，回答的是不同問題。民眾檢視政策時，可要求清楚的設置理由、設備檢定資料，以及設置前後的事故和交通量資料。 本次來源沒有提供足以比較的前後事故、車流與其他道路改善資料，也未採訪當地居民，無法判定設置造成多少安全效益或代表所有用路人的看法。不能只用開單數量替代成效評估。",
+          "sourceUrls": [
+            "https://www.chpb.gov.tw/Announcement/C002100?ID=07f035c8-f623-4132-8455-1e88594189ba&PageIndex=31&PageType=1",
+            "https://www.bsmi.gov.tw/wSite/ct?ctNode=8321&mp=1&xItem=91407"
+          ]
+        }
+      ],
+      "question": "政府如何讓民眾查到測速設備的計量依據，也看懂設置後的安全成效？"
+    },
     {
       "id": "social-housing-leasing-and-management-20261227",
       "title": "包租和代管，租客到底跟誰簽約？",
