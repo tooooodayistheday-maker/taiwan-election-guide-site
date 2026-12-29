@@ -1,7 +1,61 @@
 {
-  "checkedAt": "2026-12-28",
+  "checkedAt": "2026-12-29",
   "editorialNote": "近期選舉議題編選，非聲量或支持度排名；對話由本站整理，不是真實民眾留言。",
   "topics": [
+    {
+      "id": "water-leak-review-and-volume-reduction-20261229",
+      "title": "漏水讓水費暴增，申請複查就能打五折嗎？",
+      "shortTitle": "漏水複查與水量核減",
+      "category": "生活政治",
+      "symbol": "◇",
+      "county": "臺北市",
+      "districts": [],
+      "relatedNames": [],
+      "date": "2026-12-29",
+      "checkedAt": "2026-12-29",
+      "articleUrl": "https://vote.tooooodayistheday.com/topics/water-leak-review-and-volume-reduction/",
+      "summary": "水費突然增加，可能是抄表、水表或漏水問題。查明原因與核准減收是兩回事；用北水處規則看懂減的是哪一段水量，也看清家庭仍須負擔的部分。",
+      "steps": [
+        {
+          "speaker": "帳單變高，先查原因",
+          "text": "台水的突增水費複查申辦頁，要求簡述要複查的事項，並提醒先注意檢修內線是否漏水，不用水時水量計應靜止。因此，帳單突然變高時，先釐清異常原因，比直接認定調價或漏水更可靠。 複查是查明異常的入口，申請送出並不等於已核准減免。台水頁面另明示其供水轄區未包含臺北市等地；先確認帳單上的供水單位，再找對受理窗口，不能把不同單位的規則直接互套。",
+          "sourceUrls": [
+            "https://www.water.gov.tw/ch/ECounter/Explain?nodeId=752&type=18"
+          ]
+        },
+        {
+          "speaker": "北水處限定隱蔽、不易察覺的漏水",
+          "text": "北水處要點把適用範圍限於用戶內線隱蔽、不易察覺的漏水。用戶提出當期水量突增異議或申請減免後，營業分處須派員勘察現場，審查後由分處主任核定。並非所有漏水都能直接套用。 這份規則頁標示2017年5月15日修正，本文於2026年12月29日回看制度。台水的複查說明與北水處的核減規則屬不同供水單位，不能拼成一套全臺通用的減免承諾。",
+          "sourceUrls": [
+            "https://webs.water.gov.taipei/law/Law_ArticleContent?m=27",
+            "https://www.water.gov.tw/ch/ECounter/Explain?nodeId=752&type=18"
+          ]
+        },
+        {
+          "speaker": "二分之一，是水量差額的一半",
+          "text": "依北水處要點，先從申請當期抄見水量，扣除自去年同期至前一期之間，正常用水連續兩期的平均水量，再把餘量核減二分之一。不能一律拿最近兩期當基準，因為規則要求正常用水。 純計算示例：若當期100度、經認定的正常兩期平均40度，差額60度，核減30度；剩下的漏水餘量30度，規則另要求按最低級距費率計算。這不是100度直接減半，也不是整張帳單打五折；實際金額仍須核定。",
+          "sourceUrls": [
+            "https://webs.water.gov.taipei/law/Law_ArticleContent?m=27"
+          ]
+        },
+        {
+          "speaker": "這期核減，不保證下一期繼續減",
+          "text": "北水處另規定，已因隱蔽漏水獲准減計水量，接獲修復通知後卻未及時修復，導致次期水量仍未恢復正常，就不再核減。對家庭來說，核減後仍要處理持續漏水，否則可能再收到高額帳單。 從規則設計看，一部分突增水量可核減，同時保留及時修漏的要求。這是本文對制度效果的解讀；本次沒有取得申請件數、通過率或修漏成效，不能據此宣稱已有效減輕所有家庭負擔。",
+          "sourceUrls": [
+            "https://webs.water.gov.taipei/law/Law_ArticleContent?m=27"
+          ]
+        },
+        {
+          "speaker": "家庭要核對什麼，政府要交代什麼？",
+          "text": "用戶可要求釐清：異常原因為何、現場勘查如何認定、選哪兩期正常水量當基準，以及核減前後各項金額怎麼算。這些是依公開規則整理的核對問題，不代表每戶都符合核減條件。 本次未核算個別帳單，也未確認租客、屋主或社區之間由誰支付修繕費，或其他代收費用是否同步調整。主管單位若公布處理時間、核准與不核准理由及申訴管道，才更方便民眾檢驗公平性；本文未取得這些完整執行資料。",
+          "sourceUrls": [
+            "https://www.water.gov.tw/ch/ECounter/Explain?nodeId=752&type=18",
+            "https://webs.water.gov.taipei/law/Law_ArticleContent?m=27"
+          ]
+        }
+      ],
+      "question": "漏水難以及早察覺時，供水單位如何說清核減依據，同時促使用戶及時修復？"
+    },
     {
       "id": "average-speed-enforcement-and-measurement-20261228",
       "title": "區間測速量的是什麼，準不準又由誰把關？",

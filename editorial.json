@@ -1,11 +1,19 @@
 {
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "groups": [
     {
       "id": "daily-politics",
       "title": "今天，政治離你多近？",
       "intro": "先從買菜、喝茶與出門的一小步開始。",
       "cards": [
+        {
+          "title": "漏水讓水費暴增，申請複查就能打五折嗎？",
+          "summary": "水費突然增加，可能是抄表、水表或漏水問題。查明原因與核准減收是兩回事；用北水處規則看懂減的是哪一段水量，也看清家庭仍須負擔的部分。",
+          "url": "topics/water-leak-review-and-volume-reduction/",
+          "image": "assets/editorial-notes.svg",
+          "label": "制度解釋",
+          "date": "2026-12-29"
+        },
         {
           "title": "區間測速量的是什麼，準不準又由誰把關？",
           "summary": "區間測速用一段路的距離和通行時間計算平均速率。道路管理的安全目標、設備檢定是否合格，以及實際事故是否減少，需要不同證據回答。",
