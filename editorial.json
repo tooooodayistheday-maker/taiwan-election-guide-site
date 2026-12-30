@@ -1,11 +1,19 @@
 {
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "groups": [
     {
       "id": "daily-politics",
       "title": "今天，政治離你多近？",
       "intro": "先從買菜、喝茶與出門的一小步開始。",
       "cards": [
+        {
+          "title": "國中小代收代辦費，繳不出來能找誰協助？",
+          "summary": "收費單上的代收代辦費有不同用途，補助也有指定項目與審查程序。先分清收費依據、家庭困難認定與核定結果，才能安排就學支出。",
+          "url": "topics/compulsory-school-fee-assistance/",
+          "image": "assets/editorial-notes.svg",
+          "label": "制度解釋",
+          "date": "2026-12-30"
+        },
         {
           "title": "漏水讓水費暴增，申請複查就能打五折嗎？",
           "summary": "水費突然增加，可能是抄表、水表或漏水問題。查明原因與核准減收是兩回事；用北水處規則看懂減的是哪一段水量，也看清家庭仍須負擔的部分。",

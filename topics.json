@@ -1,7 +1,53 @@
 {
-  "checkedAt": "2026-12-29",
+  "checkedAt": "2026-12-30",
   "editorialNote": "近期選舉議題編選，非聲量或支持度排名；對話由本站整理，不是真實民眾留言。",
   "topics": [
+    {
+      "id": "compulsory-school-fee-assistance-20261230",
+      "title": "國中小代收代辦費，繳不出來能找誰協助？",
+      "shortTitle": "代收代辦費與就學協助",
+      "category": "生活政治",
+      "symbol": "◇",
+      "county": "新北市",
+      "districts": [],
+      "relatedNames": [],
+      "date": "2026-12-30",
+      "checkedAt": "2026-12-30",
+      "articleUrl": "https://vote.tooooodayistheday.com/topics/compulsory-school-fee-assistance/",
+      "summary": "收費單上的代收代辦費有不同用途，補助也有指定項目與審查程序。先分清收費依據、家庭困難認定與核定結果，才能安排就學支出。",
+      "steps": [
+        {
+          "speaker": "收費單要逐項看",
+          "text": "新北市辦法規定公立學校免收雜費，代收代辦費則另列項目，不能自行另立名目。家長核對帳單時，要先分清是哪種費用，再問適用的收費依據。這是2025年修正規則的制度回看，不是今天新增收費。",
+          "sourceUrls": [
+            "https://web.law.ntpc.gov.tw/Scripts/FLAWDAT0202.aspx?fcode=C0050280"
+          ]
+        },
+        {
+          "speaker": "補助的三項，不等於整張帳單",
+          "text": "國教署計畫指定書籍、家長會與團保三項費用，並要求避免重複支領。對象包含低收入戶、中低收入戶，以及家庭突遭變故、經導師家訪認定需要幫助的在籍學生。不能把三項補助理解成所有代辦支出都免付。",
+          "sourceUrls": [
+            "https://www.k12ea.gov.tw/Tw/Station/AffairDetail?filter=63F293A9-0155-41A3-97B7-46E43E4685FE&id=5a084583-904b-41a7-93c2-fdd812109792"
+          ]
+        },
+        {
+          "speaker": "學校初審，還有後續複審",
+          "text": "國教署說明由學校在開學後一個月內調查、初審並造冊，地方教育主管機關複審後提報。這是機關作業時程，不能當作每所學校相同的家長申請截止日。送出資料也不等於已核定；家庭應向學校確認受理時間與處理結果。",
+          "sourceUrls": [
+            "https://www.k12ea.gov.tw/Tw/Station/AffairDetail?filter=63F293A9-0155-41A3-97B7-46E43E4685FE&id=5a084583-904b-41a7-93c2-fdd812109792"
+          ]
+        },
+        {
+          "speaker": "困難協助與帳目公開，都要問清楚",
+          "text": "新北市辦法要求收支公告，結餘原則上按比例退還；對不符列舉減免身分但確實無力繳納者，學校仍應協助辦理。家長可詢問可用的協助與結餘處理方式。 本次未取得個別學校申請通過率、實際補助額與處理天數，不能宣稱每戶都已減輕負擔；清楚說明資格、審查與帳目，才方便檢驗制度是否照顧到需要的人。",
+          "sourceUrls": [
+            "https://web.law.ntpc.gov.tw/Scripts/FLAWDAT0202.aspx?fcode=C0050280",
+            "https://www.k12ea.gov.tw/Tw/Station/AffairDetail?filter=63F293A9-0155-41A3-97B7-46E43E4685FE&id=5a084583-904b-41a7-93c2-fdd812109792"
+          ]
+        }
+      ],
+      "question": "學校如何讓需要協助的家庭知道申請方式，也讓各項收費與補助結果容易核對？"
+    },
     {
       "id": "water-leak-review-and-volume-reduction-20261229",
       "title": "漏水讓水費暴增，申請複查就能打五折嗎？",
