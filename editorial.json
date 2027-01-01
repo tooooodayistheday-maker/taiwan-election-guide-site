@@ -1,11 +1,19 @@
 {
-  "updated_at": "2026-12-30",
+  "updated_at": "2027-01-01",
   "groups": [
     {
       "id": "daily-politics",
       "title": "今天，政治離你多近？",
       "intro": "先從買菜、喝茶與出門的一小步開始。",
       "cards": [
+        {
+          "title": "租屋設備壞了，能直接修好再扣房租嗎？",
+          "summary": "租屋修繕牽涉居住品質，也牽涉誰先墊錢。先釐清責任、通知與催告，再談費用償還或扣租，才能減少雙方爭議。",
+          "url": "topics/rental-repair-notice-and-costs/",
+          "image": "assets/editorial-notes.svg",
+          "label": "制度解釋",
+          "date": "2027-01-01"
+        },
         {
           "title": "國中小代收代辦費，繳不出來能找誰協助？",
           "summary": "收費單上的代收代辦費有不同用途，補助也有指定項目與審查程序。先分清收費依據、家庭困難認定與核定結果，才能安排就學支出。",

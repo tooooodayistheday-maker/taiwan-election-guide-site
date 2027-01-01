@@ -1,7 +1,54 @@
 {
-  "checkedAt": "2026-12-30",
+  "checkedAt": "2027-01-01",
   "editorialNote": "近期選舉議題編選，非聲量或支持度排名；對話由本站整理，不是真實民眾留言。",
   "topics": [
+    {
+      "id": "rental-repair-notice-and-costs-20270101",
+      "title": "租屋設備壞了，能直接修好再扣房租嗎？",
+      "shortTitle": "租屋修繕通知與費用",
+      "category": "生活政治",
+      "symbol": "◇",
+      "county": "臺北市",
+      "districts": [],
+      "relatedNames": [],
+      "date": "2027-01-01",
+      "checkedAt": "2027-01-01",
+      "articleUrl": "https://vote.tooooodayistheday.com/topics/rental-repair-notice-and-costs/",
+      "summary": "租屋修繕牽涉居住品質，也牽涉誰先墊錢。先釐清責任、通知與催告，再談費用償還或扣租，才能減少雙方爭議。",
+      "steps": [
+        {
+          "speaker": "先問誰負責，再問誰付錢",
+          "text": "設備損壞可能影響日常居住，也讓房客面臨墊付維修費的壓力。條例第8條要求房東交付並維持適合約定居住使用的住宅，簽約前也應說明自己負責的修繕項目、範圍與聯絡方式。 房客可先核對交屋設備與契約，向房東說明故障；雙方對損壞原因或責任有不同說法時，仍需證據釐清，不能只憑誰先叫修就決定由誰負擔。",
+          "sourceUrls": [
+            "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060125"
+          ]
+        },
+        {
+          "speaker": "自行修繕與扣租有前提",
+          "text": "條例與民法第430條都把自行修繕後請求費用或扣租，連結到應由房東負責、已給修繕期限而房東未處理等條件。並非所有叫修支出都能直接從下一期租金扣掉。 為便於釐清，可保存故障照片、通知與催告紀錄、估價及單據。這是留存證據的做法，不代表單據齊全就一定能取得全部費用；責任與必要支出仍可能有爭議。",
+          "sourceUrls": [
+            "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060125",
+            "https://mojlaw.moj.gov.tw/LawContentExtent.aspx?LSID=FL001351&LawNo=430"
+          ]
+        },
+        {
+          "speaker": "法條沒有統一的幾天內修好",
+          "text": "民法第430條使用相當期限，條例第8條使用適當期限；這兩個條號是規則位置，不是430天或8天的維修期限。本次核讀條文沒有給所有故障一個統一日數。 本稿未取得個別租約、現場鑑定及維修報價，無法判斷某件故障該等多久、可扣多少。要終止租約也涉及適用條件與通知程序，不能把一般說明當成個案結論。",
+          "sourceUrls": [
+            "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060125",
+            "https://mojlaw.moj.gov.tw/LawContentExtent.aspx?LSID=FL001351&LawNo=430"
+          ]
+        },
+        {
+          "speaker": "談不攏時，地方政府有調處管道",
+          "text": "條例第16條提供房東或房客向直轄市、縣市政府申請住宅租賃爭議調處的管道，免繳調處費用。免的是這項費用，不能延伸成所有鑑定、維修或後續程序都免費。 地方治理可追問窗口是否好找、受理後多久回應、需要哪些資料。本次未取得各地處理時間與結果統計，無法據此評比服務成效。",
+          "sourceUrls": [
+            "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060125"
+          ]
+        }
+      ],
+      "question": "地方政府如何讓房東房客容易找到修繕諮詢與爭議調處窗口？"
+    },
     {
       "id": "compulsory-school-fee-assistance-20261230",
       "title": "國中小代收代辦費，繳不出來能找誰協助？",
