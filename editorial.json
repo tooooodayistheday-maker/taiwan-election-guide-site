@@ -1,11 +1,19 @@
 {
-  "updated_at": "2027-01-01",
+  "updated_at": "2027-01-02",
   "groups": [
     {
       "id": "daily-politics",
       "title": "今天，政治離你多近？",
       "intro": "先從買菜、喝茶與出門的一小步開始。",
       "cards": [
+        {
+          "title": "停車費繳過了，收到催繳單還要再付嗎？",
+          "summary": "停車費、催繳工本費與罰鍰是不同項目。已付款卻收到通知時，先核對單號與繳款紀錄，才能避免重複付款，也不漏掉真正的欠費。",
+          "url": "topics/roadside-parking-payment-and-reminders/",
+          "image": "assets/editorial-notes.svg",
+          "label": "制度解釋",
+          "date": "2027-01-02"
+        },
         {
           "title": "租屋設備壞了，能直接修好再扣房租嗎？",
           "summary": "租屋修繕牽涉居住品質，也牽涉誰先墊錢。先釐清責任、通知與催告，再談費用償還或扣租，才能減少雙方爭議。",

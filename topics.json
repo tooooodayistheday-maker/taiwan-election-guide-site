@@ -1,7 +1,53 @@
 {
-  "checkedAt": "2027-01-01",
+  "checkedAt": "2027-01-02",
   "editorialNote": "近期選舉議題編選，非聲量或支持度排名；對話由本站整理，不是真實民眾留言。",
   "topics": [
+    {
+      "id": "roadside-parking-payment-and-reminders-20270102",
+      "title": "停車費繳過了，收到催繳單還要再付嗎？",
+      "shortTitle": "停車欠費與繳款核對",
+      "category": "生活政治",
+      "symbol": "◇",
+      "county": "基隆市",
+      "districts": [],
+      "relatedNames": [],
+      "date": "2027-01-02",
+      "checkedAt": "2027-01-02",
+      "articleUrl": "https://vote.tooooodayistheday.com/topics/roadside-parking-payment-and-reminders/",
+      "summary": "停車費、催繳工本費與罰鍰是不同項目。已付款卻收到通知時，先核對單號與繳款紀錄，才能避免重複付款，也不漏掉真正的欠費。",
+      "steps": [
+        {
+          "speaker": "繳過卻被催，先確認是不是同一筆",
+          "text": "對車主而言，已付款又收到催繳單，最困惑的是到底還欠不欠。基隆官方問答說明，代收資料要經彙整、檢核再傳入資料庫，可能出現繳了卻仍顯示未繳的時間差，並建議保留收據、核對單號。 可先向停車管理窗口查詢，依要求提供繳款證明與通知單供查明。收到通知不宜直接當成另一筆費用再付，也不能自行認定通知無效而放著不管。",
+          "sourceUrls": [
+            "https://park.klcg.gov.tw/FAQs"
+          ]
+        },
+        {
+          "speaker": "入帳時間，不等於可以晚繳的期限",
+          "text": "基隆第22題以約3日說明代收資料處理；第23題另區分實體單與補單，並列傳輸異常時的處理時程。這些是不同作業情境，不能讀成所有管道都一定立即銷單。 問答中的作業日數，也不是給車主額外延後繳費的寬限。實際是否已完成繳款、何時銷單，仍要核對該筆紀錄與通知內容；本稿未取得個別交易，無法代判欠費。",
+          "sourceUrls": [
+            "https://park.klcg.gov.tw/FAQs"
+          ]
+        },
+        {
+          "speaker": "停車費、工本費、罰鍰要分開看",
+          "text": "臺中問答將催繳工本費解釋為資料整理、印製及郵寄等行政成本，並非停車時間增加的費用。其說明列平信工本費15元、雙掛號50元，另說明逾補繳程序仍未繳納才涉及300元罰鍰。 15、50與300分屬不同項目，不能把其中一個數字當成所有欠費的總額，也不能認為繳了罰鍰就代替原停車費。這是臺中公開問答的制度說明，不能把其地方工本費與時程直接套到基隆。",
+          "sourceUrls": [
+            "https://tcparking.taichung.gov.tw/ParkWeb/Pages/BusinessInformation/QuestionAndAnswer"
+          ]
+        },
+        {
+          "speaker": "代扣提醒，也需要核對實際扣款",
+          "text": "基隆問答說明，通知單標示已綁定代扣，是為避免家人又拿單繳一次；相關代繳服務仍須注意生效通知與扣款功能。臺中也提醒已申請代扣者避免再持單付款。綁定、扣款與銷單應逐步核對。 地方治理可追問：查詢能否清楚顯示付款日期、沖銷狀態與處理窗口？本次只有兩地服務說明，未取得錯誤催繳件數、退費時間或成本帳目，不能據此認定哪個城市較有效率。",
+          "sourceUrls": [
+            "https://park.klcg.gov.tw/FAQs",
+            "https://tcparking.taichung.gov.tw/ParkWeb/Pages/BusinessInformation/QuestionAndAnswer"
+          ]
+        }
+      ],
+      "question": "地方政府如何讓停車繳款、入帳與催繳資料更容易核對？"
+    },
     {
       "id": "rental-repair-notice-and-costs-20270101",
       "title": "租屋設備壞了，能直接修好再扣房租嗎？",
